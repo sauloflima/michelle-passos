@@ -272,11 +272,11 @@ if (emPrevia) {
   const PREVIA = {
     "titulo-profissional": "TÍTULO PROFISSIONAL",
     "responsavel-tecnica": "Responsável técnica: NOME DA RESPONSÁVEL",
-    email: "contato@dominio.com.br",
+    email: "contato@dominio.example",
     horario: "Segunda a sexta, das 00h às 00h",
     cep: "CEP 00000-000",
     "instagram-confirmar": "Perfil a confirmar",
-    "email-encarregado": "privacidade@dominio.com.br",
+    "email-encarregado": "privacidade@dominio.example",
   };
   document.querySelectorAll("[data-pendente-grupo]").forEach((g) => (g.hidden = false));
   document.querySelectorAll("[data-pendente],[data-pendente-priv]").forEach((el) => {
